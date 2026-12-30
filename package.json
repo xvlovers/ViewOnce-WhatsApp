@@ -1,0 +1,22 @@
+{
+  "author": "XvLovers",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.3.1",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "description": "ViewOnce Bot \u2014 bot WhatsApp simple untuk membuka media view-once (owner-only), by XvLovers",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "name": "viewonce-bot",
+  "scripts": {
+    "check": "node scripts/check.js",
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "1.2.0"
+}
